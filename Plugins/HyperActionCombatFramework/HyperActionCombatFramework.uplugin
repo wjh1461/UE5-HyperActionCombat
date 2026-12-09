@@ -55,6 +55,10 @@
 		{
 			"Name": "ModularGameplay",
 			"Enabled": true
+		},
+		{
+			"Name": "GameplayCameras",
+			"Enabled": true
 		}
 	]
 }

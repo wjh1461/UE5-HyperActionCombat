@@ -33,7 +33,9 @@ public class HyperActionCombatFramework : ModuleRules
 				"GameplayTasks",
 				
 				"Mover",
-				"ModularGameplay"
+				"ModularGameplay",
+				
+				"GameplayCameras"
 			}
 			);
 			
